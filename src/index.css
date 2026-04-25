@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;900&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-vibrant-bg: #FFFDF2;
+  --color-vibrant-amber: #78350f; /* amber-900 */
+  --color-vibrant-orange: #f97316; /* orange-500 */
+  --color-vibrant-green: #22c55e; /* green-500 */
+  --color-vibrant-sky: #0ea5e9; /* sky-500 */
+  --color-vibrant-yellow: #facc15; /* yellow-400 */
+}
+
+@layer base {
+  body {
+    @apply bg-vibrant-bg text-vibrant-amber font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-black tracking-tight text-vibrant-amber uppercase;
+  }
+}
+
+.organic-shape {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.vibrant-card {
+  @apply bg-white p-6 rounded-[40px] shadow-xl border-b-8 transition-transform duration-300;
+}
